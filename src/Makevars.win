@@ -1,0 +1,2 @@
+# The package mixes C++ and Fortran, so link the Fortran runtime libraries.
+PKG_LIBS = $(FLIBS)
